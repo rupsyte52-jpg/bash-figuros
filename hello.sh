@@ -1,0 +1,1 @@
+echo Sveikas, Git pasauli!
